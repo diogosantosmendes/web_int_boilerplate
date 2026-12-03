@@ -28,6 +28,14 @@ Create entity folders under `types/`, `components/`, or `services/` only when a
 real feature needs them; do not add placeholder entities. The existing
 `assets/` folder holds static assets.
 
+## Routing and UI
+
+- Keep the router and route table in `src/app/`; route screens belong in
+  `src/pages/`. Use router links for in-app navigation.
+- Import Bootstrap CSS once in `src/main.tsx` before `src/styles/global.css`.
+  Prefer Bootstrap utilities and components in page markup; add custom CSS only
+  for project-specific needs.
+
 ## Dependency rules
 
 1. Entity models and business rules in `types/<entity>/` must not depend on

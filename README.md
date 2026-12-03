@@ -20,6 +20,8 @@ production build.
   feature.
 - Record every change in [docs/history/CHANGELOG.md](docs/history/CHANGELOG.md)
   and durable architectural decisions in [docs/decisions/](docs/decisions/).
+- Routes are defined in `src/app/` with React Router; pages use Bootstrap CSS
+  and utilities, imported once in `src/main.tsx`.
 - GitHub Copilot configuration lives in `.github/`: repository and path-specific
   instructions, prompt files (slash commands), skills, and agent profiles.
 
